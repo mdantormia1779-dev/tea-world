@@ -1,0 +1,6 @@
+.active{
+    background-color: #15803D;
+    color: white;
+}
+
+@import "tailwindcss"
